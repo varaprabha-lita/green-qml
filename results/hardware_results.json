@@ -1,0 +1,75 @@
+{
+  "backend": "IBM Quantum: ibm_fez",
+  "shots": 1024,
+  "n_qubits": 4,
+  "n_train_sub": 30,
+  "n_test_sub": 30,
+  "seed": 0,
+  "started": "2026-12-20 14:41:35",
+  "logreg_same_subsample": {
+    "acc": 0.8333333333333334,
+    "bal_acc": 0.8492063492063492,
+    "f1": 0.7619047619047619,
+    "auc": 0.9523809523809523
+  },
+  "vqc": {
+    "hardware": {
+      "acc": 0.8333333333333334,
+      "bal_acc": 0.8492063492063492,
+      "f1": 0.7619047619047619,
+      "auc": 0.843915343915344
+    },
+    "simulator_exact": {
+      "acc": 0.8,
+      "bal_acc": 0.8253968253968254,
+      "f1": 0.7272727272727273,
+      "auc": 0.8253968253968254
+    },
+    "simulator_1024_shots": {
+      "acc": 0.8333333333333334,
+      "bal_acc": 0.8492063492063492,
+      "f1": 0.7619047619047619,
+      "auc": 0.8253968253968254
+    },
+    "prediction_agreement_hw_vs_exact": 0.9666666666666667,
+    "mean_abs_error_z0": 0.03205756170373918,
+    "wall_s": 30.25479030609131,
+    "transpiled_depth_median": 50,
+    "two_qubit_gates_median": 14
+  },
+  "qsvm": {
+    "hardware": {
+      "acc": 0.7333333333333333,
+      "bal_acc": 0.7142857142857142,
+      "f1": 0.6,
+      "auc": 0.8095238095238095
+    },
+    "simulator_exact": {
+      "acc": 0.7333333333333333,
+      "bal_acc": 0.7142857142857142,
+      "f1": 0.6,
+      "auc": 0.8095238095238095
+    },
+    "simulator_1024_shots": {
+      "acc": 0.7333333333333333,
+      "bal_acc": 0.7142857142857142,
+      "f1": 0.6,
+      "auc": 0.835978835978836
+    },
+    "prediction_agreement_hw_vs_exact": 1.0,
+    "kernel_mean_abs_error": 0.011261211977746497,
+    "kernel_mean_abs_error_shot_noise_only": 0.010215698394469794,
+    "wall_s": 282.5922656059265,
+    "full_kernel_on_hardware": false,
+    "transpiled_depth_median": 6
+  },
+  "ibm_job_ids": [
+    "dcjpni1kg2os73eldigg",
+    "dcjpnr9kg2os73eldisg"
+  ],
+  "ibm_usage": [
+    11,
+    243
+  ],
+  "finished": "2026-12-20 14:46:48"
+}

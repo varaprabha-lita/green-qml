@@ -1,0 +1,46 @@
+\begin{tabular}{llrrrrrrr}
+\toprule
+dataset & model & acc & bal_acc & auc & energy_j_total & n_qubits & depth & total_shots \\
+\midrule
+german_credit & LogReg & 0.733 & 0.737 & 0.805 & 0.0324 & - & - & - \\
+german_credit & LogReg (n=500) & 0.772 & 0.771 & 0.824 & 0.0345 & - & - & - \\
+german_credit & SVM-RBF (n=500) & 0.72 & 0.709 & 0.788 & 0.0687 & - & - & - \\
+german_credit & SVM-RBF & 0.727 & 0.725 & 0.794 & 0.114 & - & - & - \\
+german_credit & XGBoost & 0.75 & 0.66 & 0.77 & 2.98 & - & - & - \\
+german_credit & RandomForest (n=500) & 0.76 & 0.696 & 0.77 & 3.39 & - & - & - \\
+german_credit & XGBoost (n=500) & 0.744 & 0.667 & 0.755 & 3.68 & - & - & - \\
+german_credit & RandomForest & 0.747 & 0.705 & 0.794 & 3.87 & - & - & - \\
+german_credit & QSVM-4q & 0.668 & 0.678 & 0.735 & 2.56e+09 & 4 & 2 & 3.84e+08 \\
+german_credit & QSVM-6q & 0.668 & 0.682 & 0.784 & 2.56e+09 & 6 & 2 & 3.84e+08 \\
+german_credit & QSVM-8q & 0.684 & 0.693 & 0.772 & 2.56e+09 & 8 & 2 & 3.84e+08 \\
+german_credit & VQC-4q & 0.7 & 0.691 & 0.682 & 5.02e+09 & 4 & 13 & 7.53e+08 \\
+german_credit & VQC-6q & 0.628 & 0.632 & 0.666 & 7.48e+09 & 6 & 16 & 1.12e+09 \\
+german_credit & VQC-8q & 0.648 & 0.622 & 0.698 & 9.93e+09 & 8 & 19 & 1.49e+09 \\
+nifty_direction & LogReg (n=500) & 0.472 & 0.511 & 0.481 & 0.0195 & - & - & - \\
+nifty_direction & LogReg & 0.505 & 0.503 & 0.502 & 0.0215 & - & - & - \\
+nifty_direction & SVM-RBF (n=500) & 0.468 & 0.508 & 0.532 & 0.0577 & - & - & - \\
+nifty_direction & SVM-RBF & 0.527 & 0.536 & 0.557 & 0.738 & - & - & - \\
+nifty_direction & XGBoost (n=500) & 0.52 & 0.53 & 0.527 & 3.17 & - & - & - \\
+nifty_direction & XGBoost & 0.516 & 0.509 & 0.528 & 3.17 & - & - & - \\
+nifty_direction & RandomForest (n=500) & 0.468 & 0.486 & 0.491 & 4.13 & - & - & - \\
+nifty_direction & RandomForest & 0.524 & 0.524 & 0.532 & 10.5 & - & - & - \\
+nifty_direction & LSTM & 0.514 & 0.498 & 0.487 & 50.3 & - & - & - \\
+nifty_direction & QSVM-4q & 0.464 & 0.516 & 0.501 & 2.56e+09 & 4 & 2 & 3.84e+08 \\
+nifty_direction & QSVM-6q & 0.456 & 0.499 & 0.498 & 2.56e+09 & 6 & 2 & 3.84e+08 \\
+nifty_direction & VQC-4q & 0.528 & 0.502 & 0.517 & 5.02e+09 & 4 & 13 & 7.53e+08 \\
+nifty_direction & VQC-6q & 0.512 & 0.504 & 0.501 & 7.48e+09 & 6 & 16 & 1.12e+09 \\
+spx_direction & LogReg (n=500) & 0.472 & 0.478 & 0.468 & 0.0183 & - & - & - \\
+spx_direction & LogReg & 0.497 & 0.498 & 0.491 & 0.0222 & - & - & - \\
+spx_direction & SVM-RBF (n=500) & 0.496 & 0.498 & 0.515 & 0.0577 & - & - & - \\
+spx_direction & SVM-RBF & 0.51 & 0.514 & 0.508 & 0.85 & - & - & - \\
+spx_direction & XGBoost (n=500) & 0.516 & 0.514 & 0.512 & 3.18 & - & - & - \\
+spx_direction & XGBoost & 0.513 & 0.5 & 0.505 & 3.21 & - & - & - \\
+spx_direction & RandomForest (n=500) & 0.512 & 0.513 & 0.519 & 3.83 & - & - & - \\
+spx_direction & RandomForest & 0.513 & 0.511 & 0.501 & 11.2 & - & - & - \\
+spx_direction & LSTM & 0.54 & 0.488 & 0.484 & 48.9 & - & - & - \\
+spx_direction & QSVM-4q & 0.5 & 0.522 & 0.508 & 2.56e+09 & 4 & 2 & 3.84e+08 \\
+spx_direction & QSVM-6q & 0.476 & 0.483 & 0.463 & 2.56e+09 & 6 & 2 & 3.84e+08 \\
+spx_direction & VQC-4q & 0.528 & 0.491 & 0.489 & 5.02e+09 & 4 & 13 & 7.53e+08 \\
+spx_direction & VQC-6q & 0.504 & 0.474 & 0.44 & 7.48e+09 & 6 & 16 & 1.12e+09 \\
+\bottomrule
+\end{tabular}
