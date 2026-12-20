@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+data/
+*.zip
+*.npz
+results/codecarbon/
+results/smoke_*.jsonl
+results/test_local.json
+results/hardware_results_pilot.json
+.env
+*token*
+*apikey*
